@@ -14,11 +14,11 @@ Fallout 4 modding, native F4SE tooling, automated QA pipelines, and MO2/Wabbajac
 
 ## Core Fork Stack (`sicknasty` branch)
 
-11 customized `core_edit` forks maintained on dedicated `sicknasty` branches (upstream `main`/`master` untouched):
+20 active forks maintained on dedicated `sicknasty` branches (upstream `main`/`master` untouched):
 
-- **Agent & Script Tooling:** [AgentCreationKit](https://github.com/KCisSICKnasty/AgentCreationKit), [xEditScripts](https://github.com/KCisSICKnasty/xEditScripts), [xeditlib](https://github.com/KCisSICKnasty/xeditlib), [pyro](https://github.com/KCisSICKnasty/pyro)
-- **CommonLibF4 & F4SE:** [CommonLibF4AE](https://github.com/KCisSICKnasty/CommonLibF4AE), [CommonLibF4OG](https://github.com/KCisSICKnasty/CommonLibF4OG), [CommonLibF4RD](https://github.com/KCisSICKnasty/CommonLibF4RD), [CommonLibF4RD-ExamplePlugin](https://github.com/KCisSICKnasty/CommonLibF4RD-ExamplePlugin), [GiddyUp2](https://github.com/KCisSICKnasty/GiddyUp2), [RobCo-Patcher](https://github.com/KCisSICKnasty/RobCo-Patcher)
-- **Runtime & Performance:** [Faster-Papyrus](https://github.com/KCisSICKnasty/Faster-Papyrus)
+- **Agent & Script Tooling:** `AgentCreationKit`, `xEditScripts`, `xeditlib`, `pyro`, `papyrus-index`, `fallout4-1` (LOOT Fallout 4 masterlist)
+- **CommonLibF4 & F4SE:** `CommonLibF4AE`, `CommonLibF4OG`, `CommonLibF4RD`, `CommonLibF4RD-ExamplePlugin`, `F4SEMenuFrameworkExample`, `FO4_Overlays`, `HookMap`, `KeyRouter`, `Addictol`
+- **Modding, Runtime & QA:** `GiddyUp2`, `RobCo-Patcher`, `Faster-Papyrus`, `ResaverPP`, `Robo-Voice-Pipeline`
 
 ## Standards
 
