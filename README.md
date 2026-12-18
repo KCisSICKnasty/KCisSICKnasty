@@ -14,13 +14,11 @@ Fallout 4 modding, native F4SE tooling, automated QA pipelines, and MO2/Wabbajac
 
 ## Core Fork Stack (`sicknasty` branch)
 
-30 customized `core_edit` forks maintained on dedicated `sicknasty` branches (upstream `main`/`master` untouched), including:
+11 customized `core_edit` forks maintained on dedicated `sicknasty` branches (upstream `main`/`master` untouched):
 
-- **Agent & Script Tooling:** `AgentCreationKit`, `xEditScripts`, `xeditlib`, `pyro`, `OpenPapyrus`, `PapyrusDotNet`
-- **CommonLibF4 & F4SE:** `CommonLibF4AE`, `CommonLibF4OG`, `CommonLibF4RD`, `CommonLibF4RD-ExamplePlugin`, `Fallout4CoreFixes`, `PerformanceTuner`, `GiddyUp2`, `RobCo-Patcher`
-- **Runtime & Performance:** `Faster-Lighting`, `Faster-Papyrus`, `ScriptLatencyFixNG`
-- **Archives & MO2:** `Bethesda-Archive-Manager`, `BSA_Browser`, `creations-browser`, `hide-buttons`, `modlist-companion`, `f4sr`, `nexus-autodl`
-- **Utilities & AI Workflows:** `hdr-switch`, `refresh-switch`, `terminal-colors-unlocked`, `plugins`, `claude-code-best-practice`, `skills`
+- **Agent & Script Tooling:** [AgentCreationKit](https://github.com/KCisSICKnasty/AgentCreationKit), [xEditScripts](https://github.com/KCisSICKnasty/xEditScripts), [xeditlib](https://github.com/KCisSICKnasty/xeditlib), [pyro](https://github.com/KCisSICKnasty/pyro)
+- **CommonLibF4 & F4SE:** [CommonLibF4AE](https://github.com/KCisSICKnasty/CommonLibF4AE), [CommonLibF4OG](https://github.com/KCisSICKnasty/CommonLibF4OG), [CommonLibF4RD](https://github.com/KCisSICKnasty/CommonLibF4RD), [CommonLibF4RD-ExamplePlugin](https://github.com/KCisSICKnasty/CommonLibF4RD-ExamplePlugin), [GiddyUp2](https://github.com/KCisSICKnasty/GiddyUp2), [RobCo-Patcher](https://github.com/KCisSICKnasty/RobCo-Patcher)
+- **Runtime & Performance:** [Faster-Papyrus](https://github.com/KCisSICKnasty/Faster-Papyrus)
 
 ## Standards
 
