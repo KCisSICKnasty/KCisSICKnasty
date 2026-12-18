@@ -14,11 +14,11 @@ Fallout 4 modding, native F4SE tooling, automated QA pipelines, and MO2/Wabbajac
 
 ## Core Fork Stack (`sicknasty` branch)
 
-20 active forks maintained on dedicated `sicknasty` branches (upstream `main`/`master` untouched):
+25 active forks maintained on dedicated `sicknasty` branches (upstream `main`/`master`/`the-one` untouched):
 
-- **Agent & Script Tooling:** `AgentCreationKit`, `xEditScripts`, `xeditlib`, `pyro`, `papyrus-index`, `fallout4-1` (LOOT Fallout 4 masterlist)
+- **Agent & Script Tooling:** `AgentCreationKit`, `xEditScripts`, `xeditlib`, `pyro`, `papyrus-index`, `papyrus-lint`, `papyrus-lint-action`, `CK-Git-Bridge`, `fallout4-1` (LOOT Fallout 4 masterlist)
 - **CommonLibF4 & F4SE:** `CommonLibF4AE`, `CommonLibF4OG`, `CommonLibF4RD`, `CommonLibF4RD-ExamplePlugin`, `F4SEMenuFrameworkExample`, `FO4_Overlays`, `HookMap`, `KeyRouter`, `Addictol`
-- **Modding, Runtime & QA:** `GiddyUp2`, `RobCo-Patcher`, `Faster-Papyrus`, `ResaverPP`, `Robo-Voice-Pipeline`
+- **Modding, Runtime & QA:** `GiddyUp2`, `RobCo-Patcher`, `Faster-Papyrus`, `ResaverPP`, `Robo-Voice-Pipeline`, `blender-agent-studio`, `mod-description-workbench`
 
 ## Standards
 
